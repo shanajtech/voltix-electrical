@@ -4,7 +4,9 @@ A bilingual electrical-services website with scroll-driven storytelling, interac
 
 [View the website](https://shanajtech.github.io/voltix-electrical/)
 
-## Highlights
+## What to try
+
+Open the homepage and scroll through the chapters. Look for the 3D illustrations as the page moves from building work to roof conduits and earthing.
 
 - Scroll-driven chapters introduce construction, wiring, fixtures, and electrical services.
 - Interactive 3D scenes illustrate building work, roof conduits, and earthing.
